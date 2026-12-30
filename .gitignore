@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# KiCad auto-generated files
+fp-info-cache
+*-backups/
+*.kicad_sch-bak
+*.kicad_pcb-bak
+~*.lck
+*.lck
+_autosave-*
