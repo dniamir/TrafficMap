@@ -2842,4 +2842,46 @@
 			)
 		)
 	)
+	(wire
+		(pts
+			(xy 34.29 73.66) (xy 50.8 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "568d6b57-7396-4f0f-97c1-15a8b752b667")
+	)
+	(hierarchical_label "USB_D-"
+		(shape bidirectional)
+		(at 34.29 73.66 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7c0d03da-a525-42ef-b488-241b9c003b9a")
+	)
+	(wire
+		(pts
+			(xy 34.29 76.2) (xy 50.8 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "434862e4-3ef4-44b4-b9a1-ee9236a75219")
+	)
+	(hierarchical_label "USB_D+"
+		(shape bidirectional)
+		(at 34.29 76.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "90bc35de-037d-488b-bfc6-d1766800cb04")
+	)
 )

@@ -56,17 +56,17 @@ College Park, San Jose, Tamien.
   module (MDBT50Q, on the top-level sheet) and an ESP32-C3-WROOM-02 sheet. The PCB
   has the nRF52840 module but no ESP32 footprint. The PCB needs updating from the
   schematic before it can be fabricated.
-- **ESP32 USB is not wired.** The ESP32 sheet has no USB D+/D- connections, so it
-  must be programmed over UART (see [Programming](#programming)).
+- **The PCB doesn't match the schematic's USB change.** In the schematic, USB D+/D-
+  now go to the ESP32 (`IO19`/`IO18`) and the nRF52840's USB pins are left
+  unconnected. The PCB still has the old wiring and needs the same change.
 - No fabrication outputs (Gerbers, BOM, pick-and-place) are included.
 
 ## Programming
 
-- **nRF52840:** over SWD with the 2×5 1.27 mm header (`J3`) and a J-Link.
-- **ESP32-C3:** over UART using the `ESP_TX` / `ESP_RX` nets, with the `ESP_BOOT`
-  and `ESP_EN` for entering the bootloader. Needs a 3.3 V USB-serial adapter
-  connected to those pins. Whether those nets reach a connector on the board is
-  not confirmed yet.
+- **ESP32-C3:** over the USB-C connector, using its built-in USB-Serial/JTAG
+  (`IO19` = D+, `IO18` = D-).
+- **nRF52840:** over SWD with the 2×5 1.27 mm header (`J3`) and a J-Link. It has
+  no USB connection in the schematic.
 
 ## Opening the design
 
