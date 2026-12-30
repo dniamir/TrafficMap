@@ -19,6 +19,8 @@ has been written yet, and the board has not been through a final review — see
 
 ## Hardware
 
+- **Microcontrollers:** nRF52840 module (MDBT50Q, BLE) and ESP32-C3-WROOM-02
+  (Wi-Fi and BLE). Both are in the schematic; only the nRF52840 is on the PCB so far.
 - **Board:** 298 mm × 298 mm, 2-layer, 1.6 mm, three M5 mounting holes.
 - **LEDs:** 52 × SK6812-E addressable RGB LEDs in one daisy chain, each with its
   own 100 nF decoupling capacitor. 26 of them sit on stations (circular footprint)
@@ -50,12 +52,21 @@ College Park, San Jose, Tamien.
 
 ## Known issues
 
-- **The schematic and PCB are out of sync.** The design is partway through a move
-  from a Nordic radio (MDBT50Q nRF52840 module plus an nRF7002 Wi-Fi module) to an
-  ESP32-C3-WROOM-02. The schematic has the new ESP32 sheet, but the PCB layout
-  still carries the Nordic modules and has no ESP32 footprint. The PCB needs
-  updating from the schematic before it can be fabricated.
+- **The schematic and PCB are out of sync.** The schematic has both an nRF52840
+  module (MDBT50Q, on the top-level sheet) and an ESP32-C3-WROOM-02 sheet. The PCB
+  has the nRF52840 module but no ESP32 footprint. The PCB needs updating from the
+  schematic before it can be fabricated.
+- **ESP32 USB is not wired.** The ESP32 sheet has no USB D+/D- connections, so it
+  must be programmed over UART (see [Programming](#programming)).
 - No fabrication outputs (Gerbers, BOM, pick-and-place) are included.
+
+## Programming
+
+- **nRF52840:** over SWD with the 2×5 1.27 mm header (`J3`) and a J-Link.
+- **ESP32-C3:** over UART using the `ESP_TX` / `ESP_RX` nets, with the `ESP_BOOT`
+  and `ESP_EN` for entering the bootloader. Needs a 3.3 V USB-serial adapter
+  connected to those pins. Whether those nets reach a connector on the board is
+  not confirmed yet.
 
 ## Opening the design
 
