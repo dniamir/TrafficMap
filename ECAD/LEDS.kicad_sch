@@ -4,6 +4,9 @@
 	(generator_version "9.0")
 	(uuid "7ae84261-195a-4f06-984e-93b753d73636")
 	(paper "User" 457.2 381)
+	(title_block
+		(title "LEDs")
+	)
 	(lib_symbols
 		(symbol "Device:C"
 			(pin_numbers

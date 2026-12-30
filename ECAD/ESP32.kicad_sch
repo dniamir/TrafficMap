@@ -1060,6 +1060,34 @@
 		(color 0 0 0 0)
 		(uuid "6ec11dc0-e189-4937-9c80-565133c72cec")
 	)
+	(no_connect
+		(at 50.8 48.26)
+		(uuid "5f73cfdf-b612-4dfe-86b7-5abe0176c25f")
+	)
+	(no_connect
+		(at 50.8 58.42)
+		(uuid "6d86dde1-4576-4421-94e4-13992ad77894")
+	)
+	(no_connect
+		(at 50.8 60.96)
+		(uuid "745eb1cc-0ace-4a94-bbca-ad62ec709032")
+	)
+	(no_connect
+		(at 50.8 45.72)
+		(uuid "799e4c7d-37dd-4958-a9dc-1f3dc932b121")
+	)
+	(no_connect
+		(at 50.8 63.5)
+		(uuid "7c791045-5e38-45ae-a554-1936010e8fc2")
+	)
+	(no_connect
+		(at 50.8 55.88)
+		(uuid "99adf289-3531-4d19-910a-f272cfdd9691")
+	)
+	(no_connect
+		(at 50.8 71.12)
+		(uuid "d1c15fa7-38da-407c-95c2-da7ba05f8b12")
+	)
 	(wire
 		(pts
 			(xy 148.59 30.48) (xy 158.75 30.48)
@@ -1169,6 +1197,16 @@
 			(type default)
 		)
 		(uuid "34381fae-0e11-4e74-a440-4d6e07c9d410")
+	)
+	(wire
+		(pts
+			(xy 30.48 132.08) (xy 30.48 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "375d0ebd-7d21-481d-ac55-09ec3b83b016")
 	)
 	(wire
 		(pts
@@ -1292,6 +1330,16 @@
 	)
 	(wire
 		(pts
+			(xy 50.8 132.08) (xy 50.8 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77f5489d-0a15-4a63-b53a-28312940bdb6")
+	)
+	(wire
+		(pts
 			(xy 147.32 48.26) (xy 152.4 48.26)
 		)
 		(stroke
@@ -1329,6 +1377,16 @@
 			(type default)
 		)
 		(uuid "81b51f32-af68-40ee-bebc-61186a463bc0")
+	)
+	(wire
+		(pts
+			(xy 60.96 132.08) (xy 60.96 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82fac111-dc4a-4e51-a1ca-9369b0a0a8fc")
 	)
 	(wire
 		(pts
@@ -1392,6 +1450,16 @@
 	)
 	(wire
 		(pts
+			(xy 60.96 137.16) (xy 60.96 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd23ddf9-318c-48d6-80be-61436badb68e")
+	)
+	(wire
+		(pts
 			(xy 134.62 48.26) (xy 137.16 48.26)
 		)
 		(stroke
@@ -1452,6 +1520,26 @@
 	)
 	(wire
 		(pts
+			(xy 30.48 137.16) (xy 30.48 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d89ce79c-f96b-4f52-a2d5-b3e68d4f9932")
+	)
+	(wire
+		(pts
+			(xy 50.8 137.16) (xy 50.8 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc50a5b5-1700-4bf5-9fd6-a6fbd8ebe94d")
+	)
+	(wire
+		(pts
 			(xy 55.88 33.02) (xy 66.04 33.02)
 		)
 		(stroke
@@ -1479,6 +1567,26 @@
 			(type default)
 		)
 		(uuid "e0396836-8b65-47cf-851d-36b8c73a9707")
+	)
+	(wire
+		(pts
+			(xy 34.29 50.8) (xy 50.8 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef2a2adf-6ea3-4c7d-ae72-9e6340941fce")
+	)
+	(wire
+		(pts
+			(xy 34.29 53.34) (xy 50.8 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f189baf1-be41-4c2c-8c4d-85e61dbdb817")
 	)
 	(wire
 		(pts
@@ -1510,6 +1618,16 @@
 		)
 		(uuid "06826272-e4fc-4853-87d0-5d8926c65c24")
 	)
+	(label "ESP_IO2"
+		(at 30.48 139.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "16df7157-c652-4a33-851a-a25b2aad1af6")
+	)
 	(label "ESP_EN"
 		(at 132.08 22.86 180)
 		(effects
@@ -1529,6 +1647,16 @@
 			(justify right bottom)
 		)
 		(uuid "42b907cc-f29e-4450-9d2b-bb8e82607c1f")
+	)
+	(label "ESP_IO2"
+		(at 34.29 50.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4fd3c08d-7d45-4276-8ac3-eabbf9679268")
 	)
 	(label "ESP_BOOT"
 		(at 132.08 26.67 180)
@@ -1626,6 +1754,69 @@
 	)
 	(global_label "VDD_3p3"
 		(shape input)
+		(at 30.48 129.54 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "48928de8-7ac7-493c-bca2-b606162eb62e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 30.48 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "VDD_3p3"
+		(shape input)
+		(at 60.96 129.54 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5885f5ec-6fe2-41fd-89f3-ca380aac676f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 60.96 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "VDD_3p3"
+		(shape input)
+		(at 50.8 129.54 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5df7167e-d3b2-4044-a932-84a278222dca")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 50.8 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "VDD_3p3"
+		(shape input)
 		(at 158.75 22.86 0)
 		(fields_autoplaced yes)
 		(effects
@@ -1711,6 +1902,17 @@
 			(justify left bottom)
 		)
 		(uuid "a01505f1-ae41-47fa-87af-b981e993833e")
+	)
+	(hierarchical_label "ESP_WAKE"
+		(shape input)
+		(at 34.29 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "deac8165-1189-472c-9905-35f251810316")
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
@@ -1947,6 +2149,75 @@
 			(project "TrafficMap"
 				(path "/01e8b9bd-2382-49ee-977c-80712c9b54b2/dbd6a5f1-deb3-48bb-839e-9e2b7829f287"
 					(reference "R20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 30.48 134.62 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "43f71a66-df59-407b-b6b8-01439129a1b4")
+		(property "Reference" "R24"
+			(at 33.02 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 33.02 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 30.48 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 30.48 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 30.48 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "69d2b26b-de69-4c8d-bac8-a9833637b461")
+		)
+		(pin "2"
+			(uuid "cbfbdd48-cc9e-4172-a49d-60abeae4b02c")
+		)
+		(instances
+			(project "TrafficMap"
+				(path "/01e8b9bd-2382-49ee-977c-80712c9b54b2/dbd6a5f1-deb3-48bb-839e-9e2b7829f287"
+					(reference "R24")
 					(unit 1)
 				)
 			)
@@ -2408,6 +2679,140 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 60.96 139.7 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "9a25e75e-c882-47f9-b809-39ec6f000e1e")
+		(property "Reference" "#PWR0202"
+			(at 63.5 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 63.5 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 60.96 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 60.96 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 60.96 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "4a2dd1e5-3b95-4c3e-86ab-9c30592552ba")
+		)
+		(instances
+			(project "TrafficMap"
+				(path "/01e8b9bd-2382-49ee-977c-80712c9b54b2/dbd6a5f1-deb3-48bb-839e-9e2b7829f287"
+					(reference "#PWR0202")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 50.8 139.7 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "cf67ea25-7db5-4a90-af56-d6652d04a397")
+		(property "Reference" "#PWR0201"
+			(at 53.34 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 53.34 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 50.8 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 50.8 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 50.8 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "89a3f670-f5ef-4ec7-8d94-0fd797cf4e1c")
+		)
+		(instances
+			(project "TrafficMap"
+				(path "/01e8b9bd-2382-49ee-977c-80712c9b54b2/dbd6a5f1-deb3-48bb-839e-9e2b7829f287"
+					(reference "#PWR0201")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 142.24 69.85 90)
 		(unit 1)
@@ -2766,167 +3171,6 @@
 			)
 		)
 	)
-	(wire
-		(pts
-			(xy 34.29 53.34) (xy 50.8 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f189baf1-be41-4c2c-8c4d-85e61dbdb817")
-	)
-	(hierarchical_label "ESP_WAKE"
-		(shape input)
-		(at 34.29 53.34 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "deac8165-1189-472c-9905-35f251810316")
-	)
-	(wire
-		(pts
-			(xy 34.29 50.8) (xy 50.8 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ef2a2adf-6ea3-4c7d-ae72-9e6340941fce")
-	)
-	(label "ESP_IO2"
-		(at 34.29 50.8 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "4fd3c08d-7d45-4276-8ac3-eabbf9679268")
-	)
-	(symbol
-		(lib_id "Device:R_Small_US")
-		(at 30.48 134.62 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "43f71a66-df59-407b-b6b8-01439129a1b4")
-		(property "Reference" "R24"
-			(at 33.02 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 33.02 135.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 30.48 134.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 30.48 134.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 30.48 134.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "69d2b26b-de69-4c8d-bac8-a9833637b461")
-		)
-		(pin "2"
-			(uuid "cbfbdd48-cc9e-4172-a49d-60abeae4b02c")
-		)
-		(instances
-			(project "TrafficMap"
-				(path "/01e8b9bd-2382-49ee-977c-80712c9b54b2/dbd6a5f1-deb3-48bb-839e-9e2b7829f287"
-					(reference "R24")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 30.48 132.08) (xy 30.48 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "375d0ebd-7d21-481d-ac55-09ec3b83b016")
-	)
-	(global_label "VDD_3p3"
-		(shape input)
-		(at 30.48 129.54 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "48928de8-7ac7-493c-bca2-b606162eb62e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 30.48 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 30.48 137.16) (xy 30.48 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d89ce79c-f96b-4f52-a2d5-b3e68d4f9932")
-	)
-	(label "ESP_IO2"
-		(at 30.48 139.7 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "16df7157-c652-4a33-851a-a25b2aad1af6")
-	)
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 50.8 134.62 0)
@@ -2991,114 +3235,6 @@
 			(project "TrafficMap"
 				(path "/01e8b9bd-2382-49ee-977c-80712c9b54b2/dbd6a5f1-deb3-48bb-839e-9e2b7829f287"
 					(reference "C66")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 50.8 132.08) (xy 50.8 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "77f5489d-0a15-4a63-b53a-28312940bdb6")
-	)
-	(global_label "VDD_3p3"
-		(shape input)
-		(at 50.8 129.54 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "5df7167e-d3b2-4044-a932-84a278222dca")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 50.8 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 50.8 137.16) (xy 50.8 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dc50a5b5-1700-4bf5-9fd6-a6fbd8ebe94d")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 50.8 139.7 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "cf67ea25-7db5-4a90-af56-d6652d04a397")
-		(property "Reference" "#PWR0201"
-			(at 53.34 137.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-				(justify left)
-			)
-		)
-		(property "Value" "GND"
-			(at 53.34 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 50.8 139.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 50.8 139.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 50.8 139.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "89a3f670-f5ef-4ec7-8d94-0fd797cf4e1c")
-		)
-		(instances
-			(project "TrafficMap"
-				(path "/01e8b9bd-2382-49ee-977c-80712c9b54b2/dbd6a5f1-deb3-48bb-839e-9e2b7829f287"
-					(reference "#PWR0201")
 					(unit 1)
 				)
 			)
@@ -3172,141 +3308,5 @@
 				)
 			)
 		)
-	)
-	(wire
-		(pts
-			(xy 60.96 132.08) (xy 60.96 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "82fac111-dc4a-4e51-a1ca-9369b0a0a8fc")
-	)
-	(global_label "VDD_3p3"
-		(shape input)
-		(at 60.96 129.54 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "5885f5ec-6fe2-41fd-89f3-ca380aac676f")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 60.96 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 60.96 137.16) (xy 60.96 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bd23ddf9-318c-48d6-80be-61436badb68e")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 60.96 139.7 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "9a25e75e-c882-47f9-b809-39ec6f000e1e")
-		(property "Reference" "#PWR0202"
-			(at 63.5 137.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-				(justify left)
-			)
-		)
-		(property "Value" "GND"
-			(at 63.5 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 60.96 139.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 60.96 139.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 60.96 139.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "4a2dd1e5-3b95-4c3e-86ab-9c30592552ba")
-		)
-		(instances
-			(project "TrafficMap"
-				(path "/01e8b9bd-2382-49ee-977c-80712c9b54b2/dbd6a5f1-deb3-48bb-839e-9e2b7829f287"
-					(reference "#PWR0202")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(no_connect
-		(at 50.8 45.72)
-		(uuid "799e4c7d-37dd-4958-a9dc-1f3dc932b121")
-	)
-	(no_connect
-		(at 50.8 48.26)
-		(uuid "5f73cfdf-b612-4dfe-86b7-5abe0176c25f")
-	)
-	(no_connect
-		(at 50.8 55.88)
-		(uuid "99adf289-3531-4d19-910a-f272cfdd9691")
-	)
-	(no_connect
-		(at 50.8 58.42)
-		(uuid "6d86dde1-4576-4421-94e4-13992ad77894")
-	)
-	(no_connect
-		(at 50.8 60.96)
-		(uuid "745eb1cc-0ace-4a94-bbca-ad62ec709032")
-	)
-	(no_connect
-		(at 50.8 63.5)
-		(uuid "7c791045-5e38-45ae-a554-1936010e8fc2")
-	)
-	(no_connect
-		(at 50.8 71.12)
-		(uuid "d1c15fa7-38da-407c-95c2-da7ba05f8b12")
 	)
 )
