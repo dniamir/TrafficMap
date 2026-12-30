@@ -3487,8 +3487,16 @@
 		(uuid "205c4493-7573-48be-9601-1fc616d64162")
 	)
 	(no_connect
+		(at 143.51 80.01)
+		(uuid "34a4832a-b94c-44e5-a15e-f1180b231a5c")
+	)
+	(no_connect
 		(at 245.11 46.99)
 		(uuid "4a5a9d0d-d372-4014-a239-f716a8379e10")
+	)
+	(no_connect
+		(at 143.51 82.55)
+		(uuid "50567c81-e617-4754-8aef-dd76454a3266")
 	)
 	(no_connect
 		(at 86.36 92.71)
@@ -4062,7 +4070,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 44.45) (xy 66.04 44.45)
+			(xy 76.2 44.45) (xy 66.04 44.45)
 		)
 		(stroke
 			(width 0)
@@ -4072,7 +4080,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 46.99) (xy 125.73 46.99)
+			(xy 66.04 46.99) (xy 76.2 46.99)
 		)
 		(stroke
 			(width 0)
@@ -4182,6 +4190,16 @@
 	)
 	(wire
 		(pts
+			(xy -7.62 82.55) (xy -2.54 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4659af2-a6f1-4849-b325-b523275441c8")
+	)
+	(wire
+		(pts
 			(xy 91.44 168.91) (xy 91.44 171.45)
 		)
 		(stroke
@@ -4189,6 +4207,16 @@
 			(type default)
 		)
 		(uuid "c2f5b51e-4b85-41d1-ae9d-6d27eaa486a7")
+	)
+	(wire
+		(pts
+			(xy -7.62 80.01) (xy -2.54 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c34656e1-9d8c-4867-9ed6-fb0db180e9d3")
 	)
 	(wire
 		(pts
@@ -4500,6 +4528,16 @@
 		)
 		(uuid "4c9ca1be-d116-471e-b724-d544eca2cf35")
 	)
+	(label "USB_D-"
+		(at -2.54 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "515ed953-e1ae-4381-8678-fc0316f101ca")
+	)
 	(label "nRF_RESET"
 		(at 264.16 49.53 0)
 		(effects
@@ -4600,6 +4638,26 @@
 		)
 		(uuid "d0ae164a-bddd-49db-b56a-f37ca6e6c2e2")
 	)
+	(label "USB_D-"
+		(at 76.2 44.45 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d135ec04-5d1f-443c-929f-87feb0aacf9d")
+	)
+	(label "USB_D+"
+		(at 76.2 46.99 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "deff308b-07ba-440b-a54b-9a10a31ac27b")
+	)
 	(label "I2C_SDA"
 		(at 158.75 148.59 180)
 		(effects
@@ -4609,6 +4667,16 @@
 			(justify right bottom)
 		)
 		(uuid "e05ed33e-31f4-4a93-bda5-2814a3e07a92")
+	)
+	(label "USB_D+"
+		(at -2.54 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f7572d72-ddfc-4c0f-84f1-d4fdd6f0f8da")
 	)
 	(global_label "VDD_3p3"
 		(shape input)
@@ -8083,7 +8151,7 @@
 				(justify left top)
 			)
 		)
-				(pin "USB_D+" input
+		(pin "USB_D+" input
 			(at -7.62 80.01 0)
 			(uuid "89c5c034-346e-423a-91c5-4c016bf5b4b4")
 			(effects
@@ -8096,6 +8164,26 @@
 		(pin "USB_D-" input
 			(at -7.62 82.55 0)
 			(uuid "2e655f9b-4fff-4a21-b5fe-e329951e1af9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+				(pin "ESP_TX" bidirectional
+			(at -7.62 88.9 0)
+			(uuid "66193b80-5e69-4ccd-b5ad-245cf118b67d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ESP_RX" bidirectional
+			(at -7.62 91.44 0)
+			(uuid "1ecb413b-932c-4030-a100-9ff571710111")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8169,72 +8257,84 @@
 		)
 	)
 	(embedded_fonts no)
-	(label "USB_D-"
-		(at 129.54 44.45 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d135ec04-5d1f-443c-929f-87feb0aacf9d")
-	)
-	(label "USB_D+"
-		(at 125.73 46.99 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "deff308b-07ba-440b-a54b-9a10a31ac27b")
-	)
-	(no_connect
-		(at 143.51 80.01)
-		(uuid "34a4832a-b94c-44e5-a15e-f1180b231a5c")
-	)
-	(no_connect
-		(at 143.51 82.55)
-		(uuid "50567c81-e617-4754-8aef-dd76454a3266")
-	)
 	(wire
 		(pts
-			(xy -7.62 80.01) (xy -2.54 80.01)
+			(xy -7.62 88.9) (xy -2.54 88.9)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c34656e1-9d8c-4867-9ed6-fb0db180e9d3")
+		(uuid "9004ab98-f825-498b-b3cb-d546f4419b61")
 	)
-	(label "USB_D+"
-		(at -2.54 80.01 0)
+	(label "ESP_TX"
+		(at -2.54 88.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "f7572d72-ddfc-4c0f-84f1-d4fdd6f0f8da")
+		(uuid "b900c36a-549e-43ee-8579-68fbbc35e8fd")
 	)
 	(wire
 		(pts
-			(xy -7.62 82.55) (xy -2.54 82.55)
+			(xy -7.62 91.44) (xy -2.54 91.44)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b4659af2-a6f1-4849-b325-b523275441c8")
+		(uuid "a77f9785-ec4f-4b7c-89b4-93f42a498f62")
 	)
-	(label "USB_D-"
-		(at -2.54 82.55 0)
+	(label "ESP_RX"
+		(at -2.54 91.44 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "515ed953-e1ae-4381-8678-fc0316f101ca")
+		(uuid "25221f97-d384-41f4-a003-24334d76a3a7")
+	)
+	(wire
+		(pts
+			(xy 143.51 46.99) (xy 138.43 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cad0391a-8f27-4ae5-928d-a5d2b6cf7afe")
+	)
+	(label "ESP_TX"
+		(at 138.43 46.99 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6e7227c4-6715-405e-9219-bba174d547d6")
+	)
+	(wire
+		(pts
+			(xy 143.51 49.53) (xy 138.43 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "644bd1f4-fee6-4d63-a76f-bcd0db9d30d6")
+	)
+	(label "ESP_RX"
+		(at 138.43 49.53 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "80737672-d8e3-40b7-a66d-451951b5c93b")
 	)
 )

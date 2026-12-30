@@ -29,6 +29,9 @@ has been written yet, and the board has not been through a final review — see
   the LEDs expect.
 - **Power:** USB-C input with TVS over-voltage protection. The LEDs run from the
   5 V rail; a TPS63051 buck-boost converter produces 3.3 V for the logic.
+- **ESP32 ↔ nRF52840 link:** UART at 3.3 V. ESP32 TX (`IO21`) goes to nRF `P0.02`
+  (RX), and ESP32 RX (`IO20`) comes from nRF `P0.03` (TX). The nRF polls the ESP32
+  for Caltrain data.
 - **Light sensor:** TSL25911 ambient light sensor on I²C (address `0x29`).
 - **Controls:** power switch and reset button, plus a 2×5 1.27 mm SWD header.
 - All passives are 0805 with hand-solder footprints.
