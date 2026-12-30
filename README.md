@@ -36,8 +36,8 @@ or through a final review — see
   (0.5 A; current limit pin `ILIM0` tied high for the maximum), fed from the 5 V rail, produces a single 3.3 V rail (`VDD_3p3`) for
   the ESP32, nRF52840, light sensor and pull-ups. The nRF52840 runs in normal
   voltage mode, with `VDD` and `VDDH` both on 3.3 V.
-- **ESP32 ↔ nRF52840 link:** UART at 3.3 V. ESP32 TX (`IO21`) goes to nRF `P0.02`
-  (RX), and ESP32 RX (`IO20`) comes from nRF `P0.03` (TX). The nRF polls the ESP32
+- **ESP32 ↔ nRF52840 link:** UART at 3.3 V. ESP32 TX (`IO21`) goes to nRF `P0.04`
+  (RX), and ESP32 RX (`IO20`) comes from nRF `P0.05` (TX). The nRF polls the ESP32
   for Caltrain data.
 - **Wake line:** nRF `P0.07` drives ESP32 `IO3` (RTC wake-capable) so the nRF can wake
   the ESP32 from deep sleep. ESP32 `IO2` has a 10 k pull-up (strapping pin) and EN
@@ -45,8 +45,8 @@ or through a final review — see
 - **LED data:** the nRF output has a 100 k pull-down so the LEDs stay dark while the
   nRF is in reset.
 - **Light sensor:** TSL25911 ambient light sensor on I²C (address `0x29`).
-- **Controls and indicators:** nRF52840 reset button and a user button (`P0.11`),
-  a green 3.3 V power LED, ESP32 EN and BOOT buttons, plus a 2×5 1.27 mm SWD header.
+- **Controls and indicators:** nRF52840 reset button and a user button (`P0.11`,
+  4.7 M pull-up, active low), a red status LED on `P0.13` (active high, 2.2 k), ESP32 EN and BOOT buttons, plus a 2×5 1.27 mm SWD header.
 - **Test points:** 3V3, 5V, two GND, ESP TX/RX, LED data, I²C SDA/SCL and the wake line.
 - All passives are 0805 with hand-solder footprints.
 
@@ -54,7 +54,7 @@ or through a final review — see
 
 | Sheet | Contents |
 | --- | --- |
-| `TrafficMap.kicad_sch` | Top level: nRF52840, light sensor, level shifter, switches, power LED, test points, debug header, mounting holes |
+| `TrafficMap.kicad_sch` | Top level: nRF52840, light sensor, level shifter, switches, status LED, test points, debug header, mounting holes |
 | `USB_POWER.kicad_sch` | USB-C connector, protection (TVS, ESD array), 3.3 V buck-boost |
 | `ESP32.kicad_sch` | ESP32-C3-WROOM-02 module with two push buttons |
 | `LEDS.kicad_sch` | The 52-LED chain |
