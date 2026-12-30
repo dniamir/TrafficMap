@@ -3455,12 +3455,6 @@
 		(uuid "95294a08-9d60-4795-9f88-093f241e15fe")
 	)
 	(junction
-		(at 163.83 21.59)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "973c5e64-14d9-4164-b1cb-da0883188e34")
-	)
-	(junction
 		(at 270.51 87.63)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3970,6 +3964,16 @@
 	)
 	(wire
 		(pts
+			(xy 143.51 49.53) (xy 138.43 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "644bd1f4-fee6-4d63-a76f-bcd0db9d30d6")
+	)
+	(wire
+		(pts
 			(xy 138.43 90.17) (xy 143.51 90.17)
 		)
 		(stroke
@@ -4027,6 +4031,16 @@
 			(type default)
 		)
 		(uuid "8b8b769f-198c-4d8a-8532-274b0396dbbf")
+	)
+	(wire
+		(pts
+			(xy -7.62 88.9) (xy -2.54 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9004ab98-f825-498b-b3cb-d546f4419b61")
 	)
 	(wire
 		(pts
@@ -4140,6 +4154,16 @@
 	)
 	(wire
 		(pts
+			(xy -7.62 91.44) (xy -2.54 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a77f9785-ec4f-4b7c-89b4-93f42a498f62")
+	)
+	(wire
+		(pts
 			(xy 123.19 92.71) (xy 143.51 92.71)
 		)
 		(stroke
@@ -4240,6 +4264,16 @@
 	)
 	(wire
 		(pts
+			(xy 143.51 46.99) (xy 138.43 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cad0391a-8f27-4ae5-928d-a5d2b6cf7afe")
+	)
+	(wire
+		(pts
 			(xy 82.55 87.63) (xy 86.36 87.63)
 		)
 		(stroke
@@ -4307,16 +4341,6 @@
 			(type default)
 		)
 		(uuid "de94fb49-e026-4b4b-b78c-e8af284f5282")
-	)
-	(wire
-		(pts
-			(xy 163.83 21.59) (xy 163.83 34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dede585f-ec7e-4513-8f19-e1737ab0b000")
 	)
 	(wire
 		(pts
@@ -4488,6 +4512,16 @@
 		)
 		(uuid "090845e3-752c-4bb8-9ee5-f4ea60548aa9")
 	)
+	(label "ESP_RX"
+		(at -2.54 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "25221f97-d384-41f4-a003-24334d76a3a7")
+	)
 	(label "SWD_CLK"
 		(at 138.43 41.91 180)
 		(effects
@@ -4568,6 +4602,16 @@
 		)
 		(uuid "6deb5223-7890-40b6-9ec0-92a008852a96")
 	)
+	(label "ESP_TX"
+		(at 138.43 46.99 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6e7227c4-6715-405e-9219-bba174d547d6")
+	)
 	(label "SWD_DIO"
 		(at 138.43 39.37 180)
 		(effects
@@ -4588,6 +4632,16 @@
 		)
 		(uuid "7da8741c-cede-458e-89cb-aad80de74676")
 	)
+	(label "ESP_RX"
+		(at 138.43 49.53 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "80737672-d8e3-40b7-a66d-451951b5c93b")
+	)
 	(label "I2C_SDA"
 		(at 191.77 54.61 0)
 		(effects
@@ -4607,6 +4661,16 @@
 			(justify right bottom)
 		)
 		(uuid "a87999c3-aef3-4bbe-b9db-e0c86c392b12")
+	)
+	(label "ESP_TX"
+		(at -2.54 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b900c36a-549e-43ee-8579-68fbbc35e8fd")
 	)
 	(label "TSL_INT"
 		(at 158.75 143.51 180)
@@ -4700,7 +4764,7 @@
 			)
 		)
 	)
-	(global_label "VDD_BB_3p3"
+	(global_label "VDD_3p3"
 		(shape input)
 		(at 185.42 152.4 0)
 		(fields_autoplaced yes)
@@ -4832,7 +4896,7 @@
 			)
 		)
 	)
-	(global_label "VDD_BB_3p3"
+	(global_label "VDD_3p3"
 		(shape input)
 		(at 185.42 148.59 0)
 		(fields_autoplaced yes)
@@ -4854,7 +4918,7 @@
 			)
 		)
 	)
-	(global_label "VDD_BB_3p3"
+	(global_label "VDD_3p3"
 		(shape input)
 		(at 185.42 143.51 0)
 		(fields_autoplaced yes)
@@ -8171,7 +8235,7 @@
 				(justify right)
 			)
 		)
-				(pin "ESP_TX" bidirectional
+		(pin "ESP_TX" bidirectional
 			(at -7.62 88.9 0)
 			(uuid "66193b80-5e69-4ccd-b5ad-245cf118b67d")
 			(effects
@@ -8259,82 +8323,28 @@
 	(embedded_fonts no)
 	(wire
 		(pts
-			(xy -7.62 88.9) (xy -2.54 88.9)
+			(xy 163.83 34.29) (xy 163.83 26.67)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9004ab98-f825-498b-b3cb-d546f4419b61")
-	)
-	(label "ESP_TX"
-		(at -2.54 88.9 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b900c36a-549e-43ee-8579-68fbbc35e8fd")
+		(uuid "322ab55a-5d9a-4156-81b0-31dba6e3a41b")
 	)
 	(wire
 		(pts
-			(xy -7.62 91.44) (xy -2.54 91.44)
+			(xy 163.83 26.67) (xy 161.29 26.67)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a77f9785-ec4f-4b7c-89b4-93f42a498f62")
+		(uuid "2f6d2aaa-d343-4e46-89cb-2b0b5eafa171")
 	)
-	(label "ESP_RX"
-		(at -2.54 91.44 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "25221f97-d384-41f4-a003-24334d76a3a7")
-	)
-	(wire
-		(pts
-			(xy 143.51 46.99) (xy 138.43 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cad0391a-8f27-4ae5-928d-a5d2b6cf7afe")
-	)
-	(label "ESP_TX"
-		(at 138.43 46.99 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "6e7227c4-6715-405e-9219-bba174d547d6")
-	)
-	(wire
-		(pts
-			(xy 143.51 49.53) (xy 138.43 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "644bd1f4-fee6-4d63-a76f-bcd0db9d30d6")
-	)
-	(label "ESP_RX"
-		(at 138.43 49.53 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "80737672-d8e3-40b7-a66d-451951b5c93b")
+	(junction
+		(at 161.29 26.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "90cd8b1e-7192-40f2-a171-0ef0bc61e062")
 	)
 )

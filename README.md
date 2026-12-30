@@ -28,7 +28,9 @@ has been written yet, and the board has not been through a final review — see
 - **LED data:** SN74AHCT125 buffer shifting the 3.3 V data signal up to the 5 V
   the LEDs expect.
 - **Power:** USB-C input with TVS over-voltage protection. The LEDs run from the
-  5 V rail; a TPS63051 buck-boost converter produces 3.3 V for the logic.
+  5 V rail; a TPS63051 buck-boost converter (0.5 A max) produces a single 3.3 V
+  rail (`VDD_3p3`) for the ESP32, nRF52840, light sensor and pull-ups. The nRF52840
+  runs in normal voltage mode, with `VDD` and `VDDH` both on 3.3 V.
 - **ESP32 ↔ nRF52840 link:** UART at 3.3 V. ESP32 TX (`IO21`) goes to nRF `P0.02`
   (RX), and ESP32 RX (`IO20`) comes from nRF `P0.03` (TX). The nRF polls the ESP32
   for Caltrain data.
@@ -62,6 +64,10 @@ College Park, San Jose, Tamien.
 - **The PCB doesn't match the schematic's USB change.** In the schematic, USB D+/D-
   now go to the ESP32 (`IO19`/`IO18`) and the nRF52840's USB pins are left
   unconnected. The PCB still has the old wiring and needs the same change.
+- **The 3.3 V converter has no input source.** The TPS63051 is fed from `VBATT_ON`
+  (through the power switch), but there is no battery connector in the schematic
+  and USB 5 V is not connected to its input. It needs a battery connector and/or a
+  USB path before the board can power the logic.
 - No fabrication outputs (Gerbers, BOM, pick-and-place) are included.
 
 ## Programming

@@ -3396,7 +3396,7 @@
 			)
 		)
 	)
-	(global_label "VDD_BB_3p3"
+	(global_label "VDD_3p3"
 		(shape input)
 		(at 176.53 44.45 180)
 		(fields_autoplaced yes)
@@ -3418,7 +3418,7 @@
 			)
 		)
 	)
-	(global_label "VDD_BB_3p3"
+	(global_label "VDD_3p3"
 		(shape input)
 		(at 251.46 44.45 0)
 		(fields_autoplaced yes)

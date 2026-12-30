@@ -1520,17 +1520,6 @@
 		)
 		(uuid "21f8b0f8-c3d4-4c64-9295-69956072ba26")
 	)
-	(hierarchical_label "ESP_RX"
-		(shape bidirectional)
-		(at 92.71 40.64 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "24234484-0998-47d5-99ff-23e43fed3aab")
-	)
 	(label "ESP_IO8"
 		(at 34.29 66.04 180)
 		(effects
@@ -1560,17 +1549,6 @@
 			(justify right bottom)
 		)
 		(uuid "84af1c7d-706e-4f36-822d-ed1c00153c33")
-	)
-	(hierarchical_label "ESP_TX"
-		(shape bidirectional)
-		(at 92.71 43.18 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a01505f1-ae41-47fa-87af-b981e993833e")
 	)
 	(label "ESP_BOOT"
 		(at 166.37 67.31 0)
@@ -1624,7 +1602,7 @@
 			)
 		)
 	)
-	(global_label "VDD_BB_3p3"
+	(global_label "VDD_3p3"
 		(shape input)
 		(at 158.75 30.48 0)
 		(fields_autoplaced yes)
@@ -1646,7 +1624,7 @@
 			)
 		)
 	)
-	(global_label "VDD_BB_3p3"
+	(global_label "VDD_3p3"
 		(shape input)
 		(at 158.75 22.86 0)
 		(fields_autoplaced yes)
@@ -1668,7 +1646,7 @@
 			)
 		)
 	)
-	(global_label "VDD_BB_3p3"
+	(global_label "VDD_3p3"
 		(shape input)
 		(at 158.75 26.67 0)
 		(fields_autoplaced yes)
@@ -1689,6 +1667,17 @@
 				(hide yes)
 			)
 		)
+	)
+	(hierarchical_label "ESP_RX"
+		(shape bidirectional)
+		(at 92.71 40.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "24234484-0998-47d5-99ff-23e43fed3aab")
 	)
 	(hierarchical_label "USB_D-"
 		(shape bidirectional)
@@ -1711,6 +1700,17 @@
 			(justify right)
 		)
 		(uuid "90bc35de-037d-488b-bfc6-d1766800cb04")
+	)
+	(hierarchical_label "ESP_TX"
+		(shape bidirectional)
+		(at 92.71 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a01505f1-ae41-47fa-87af-b981e993833e")
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
@@ -2044,7 +2044,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 144.78 54.61 90)
+			(at 146.05 54.61 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2425,7 +2425,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 144.78 73.66 90)
+			(at 146.05 73.66 90)
 			(effects
 				(font
 					(size 1.27 1.27)
