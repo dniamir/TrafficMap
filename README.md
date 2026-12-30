@@ -6,7 +6,8 @@ Tamien labelled in silkscreen and a chain of addressable RGB LEDs running along 
 route. The goal is to light the LEDs to show activity along the line.
 
 **Status: work in progress.** The hardware design (v1) is in this repo. No firmware
-has been written yet, and the board has not been through a final review — see
+has been written yet, the board is laid out and routed but has not been fabricated
+or through a final review — see
 [Known issues](#known-issues) before building anything from these files.
 
 ## Repository layout
@@ -20,8 +21,10 @@ has been written yet, and the board has not been through a final review — see
 ## Hardware
 
 - **Microcontrollers:** nRF52840 module (MDBT50Q, BLE) and ESP32-C3-WROOM-02
-  (Wi-Fi and BLE). Both are in the schematic; only the nRF52840 is on the PCB so far.
-- **Board:** 298 mm × 298 mm, 2-layer, 1.6 mm, three M5 mounting holes.
+  (Wi-Fi and BLE). Both modules sit at the right edge with
+  their antennas facing out.
+- **Board:** 298 mm × 298 mm, 4-layer, 1.6 mm, three M5 mounting holes. See
+  [PCB layout](#pcb-layout).
 - **LEDs:** 52 × SK6812-E addressable RGB LEDs in one daisy chain, each with its
   own 100 nF decoupling capacitor. 26 of them sit on stations (circular footprint)
   and 26 sit between stations.
@@ -56,6 +59,23 @@ has been written yet, and the board has not been through a final review — see
 | `ESP32.kicad_sch` | ESP32-C3-WROOM-02 module with two push buttons |
 | `LEDS.kicad_sch` | The 52-LED chain |
 
+## PCB layout
+
+| Layer | Use |
+| --- | --- |
+| `F.Cu` | Map artwork, the light sensor and its short traces |
+| `In1.Cu` | Ground plane |
+| `In2.Cu` | Signals |
+| `B.Cu` | All other parts, most traces, ground fill |
+
+- Parts are on the back, except the light sensor, which is on the front beside the
+  top-right mounting hole.
+- Buttons are along the top edge and USB-C is on the right edge, both in the top
+  right.
+- Vias (0.6 mm, 0.3 mm drill, tented) are only in the top-right quarter, clear of the
+  map artwork. Order with tented vias.
+- The inner layers have copper keep-outs under both antennas.
+
 ### Stations
 
 North to south: San Francisco 4th and King, 22nd Street, Bayshore, South San
@@ -66,27 +86,23 @@ College Park, San Jose, Tamien.
 
 ## Known issues
 
-- **The schematic and PCB are out of sync.** The schematic has both an nRF52840
-  module (MDBT50Q, on the top-level sheet) and an ESP32-C3-WROOM-02 sheet. The PCB
-  has the nRF52840 module but no ESP32 footprint. The PCB needs updating from the
-  schematic before it can be fabricated.
-- **The PCB is also behind on the newer schematic changes** (UART, single 3.3 V rail,
-  USB TVS array, power LED, user button, test points, wake line, pull-ups).
-- **The PCB doesn't match the schematic's USB change.** In the schematic, USB D+/D-
-  now go to the ESP32 (`IO19`/`IO18`) and the nRF52840's USB pins are left
-  unconnected. The PCB still has the old wiring and needs the same change.
-- **The PCB still has the battery power switch (`U14`).** The schematic no longer
-  has it, so it will be removed when the PCB is updated from the schematic.
+- **Not fabricated or tested.** No Gerbers, BOM or pick-and-place files are included.
 - **USB current budget.** 52 LEDs can draw about 3 A at full white. Limit the
-  brightness in firmware to what the USB source supplies, and check the ferrite
-  bead (`FB1`, 1.5 A at 85 °C) rating against the LED current. Nothing in the design
-  limits over-current (the ferrite bead is not a protection device); consider a PTC
-  or e-fuse.
-- **Custom libraries live outside the repo** (some symbols and footprints, and an
-  absolute 3D-model path for the LED), so KiCad's ERC reports a few library warnings.
-- ERC still reports about 15 pin-type warnings from unspecified pin types on a
-  couple of symbols.
-- No fabrication outputs (Gerbers, BOM, pick-and-place) are included.
+  brightness in firmware to what the USB source supplies. The ferrite bead (`FB1`,
+  1.5 A at 85 °C) carries the LED current, and nothing limits over-current; consider a
+  PTC or e-fuse.
+- **Narrow spots in the power traces.** The 5 V and USB power traces are mostly wide,
+  but neck down to 0.2 mm in a few short places. Check these before ordering.
+- **Map artwork on `F.Cu`.** Three art shapes carry the `GND` net name without being
+  connected, so DRC lists them as unconnected. A thin line of art also crosses the
+  edge of the ESP32 antenna area.
+- **DRC** also reports solder-mask bridge, edge-clearance, thermal-relief and
+  silkscreen messages, and hole-clearance errors on the USB connector footprint. Check
+  the latter against your fab's limits.
+- **Some 3D models are missing** (USB connector, reset switch, buck-boost, light
+  sensor and tactile buttons).
+- **Custom libraries live outside the repo** (some symbols and footprints, and
+  absolute 3D-model paths), so KiCad may report library warnings.
 
 ## Programming
 
