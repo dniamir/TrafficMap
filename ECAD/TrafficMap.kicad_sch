@@ -3322,16 +3322,6 @@
 		)
 		(uuid "03051218-946a-4b2c-b55e-e8ec2e06456c")
 	)
-	(text "Power On Switch"
-		(exclude_from_sim no)
-		(at 252.222 106.68 0)
-		(effects
-			(font
-				(size 4 4)
-			)
-		)
-		(uuid "22af4861-4082-4bea-9187-746e4a85b2e7")
-	)
 	(text "Must configure 1.8V -> 3.3V"
 		(exclude_from_sim no)
 		(at 147.32 16.51 0)
@@ -3425,12 +3415,6 @@
 		(uuid "608b8336-916c-4194-b9ee-e8ef5d7e0be1")
 	)
 	(junction
-		(at 256.54 125.73)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "699c9d64-d397-48ab-8b2d-f797222df043")
-	)
-	(junction
 		(at 124.46 26.67)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3499,10 +3483,6 @@
 	(no_connect
 		(at 106.68 87.63)
 		(uuid "c2404856-636c-4e01-ac10-2a062ba3b506")
-	)
-	(no_connect
-		(at 243.84 123.19)
-		(uuid "d5d8c045-148d-47d4-bb7e-2ee4dfc0f06b")
 	)
 	(no_connect
 		(at 257.81 44.45)
@@ -3714,16 +3694,6 @@
 	)
 	(wire
 		(pts
-			(xy 256.54 125.73) (xy 260.35 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "31d1a2cd-20db-408a-8215-9255a30bf711")
-	)
-	(wire
-		(pts
 			(xy 247.65 82.55) (xy 247.65 77.47)
 		)
 		(stroke
@@ -3741,16 +3711,6 @@
 			(type default)
 		)
 		(uuid "33b68e00-cd1b-4eeb-a83a-fd2c57215e4d")
-	)
-	(wire
-		(pts
-			(xy 251.46 125.73) (xy 256.54 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "39c618bf-9377-4a35-a383-e1ed1b659366")
 	)
 	(wire
 		(pts
@@ -3861,16 +3821,6 @@
 			(type default)
 		)
 		(uuid "4f6c8ea0-da9a-42ba-af83-de5ce9c976cd")
-	)
-	(wire
-		(pts
-			(xy 236.22 118.11) (xy 243.84 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "56678b16-ea1d-4063-a394-4c5b089e4492")
 	)
 	(wire
 		(pts
@@ -4174,16 +4124,6 @@
 	)
 	(wire
 		(pts
-			(xy 256.54 128.27) (xy 256.54 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "affa6759-3150-4286-bb24-25d42bd90c0f")
-	)
-	(wire
-		(pts
 			(xy 109.22 90.17) (xy 109.22 85.09)
 		)
 		(stroke
@@ -4201,16 +4141,6 @@
 			(type default)
 		)
 		(uuid "b2be7577-8ee3-4af7-9e5a-7d45f7a4f60f")
-	)
-	(wire
-		(pts
-			(xy 260.35 128.27) (xy 260.35 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b3d00166-d607-4913-8e19-3c900416aa11")
 	)
 	(wire
 		(pts
@@ -4241,16 +4171,6 @@
 			(type default)
 		)
 		(uuid "c34656e1-9d8c-4867-9ed6-fb0db180e9d3")
-	)
-	(wire
-		(pts
-			(xy 251.46 128.27) (xy 256.54 128.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c768ecf6-c565-4ca9-9d39-42cfa48f9256")
 	)
 	(wire
 		(pts
@@ -4401,16 +4321,6 @@
 			(type default)
 		)
 		(uuid "ec4ccfdd-8844-4a5d-8623-e150bec178f8")
-	)
-	(wire
-		(pts
-			(xy 254 120.65) (xy 260.35 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f03f74ac-5eb5-44fa-9a71-8d343bbfffba")
 	)
 	(wire
 		(pts
@@ -4830,28 +4740,6 @@
 			)
 		)
 	)
-	(global_label "VBATT"
-		(shape input)
-		(at 236.22 118.11 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "34271914-196a-4f64-9c34-a53909256868")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 227.8524 118.11 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "VDD_3p3"
 		(shape input)
 		(at 93.98 168.91 0)
@@ -4958,28 +4846,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "VBATT_ON"
-		(shape input)
-		(at 260.35 120.65 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "e726400b-9f55-424c-b9dc-fd3ed5ed0afd")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 272.3462 120.65 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 				(hide yes)
 			)
 		)
@@ -7430,71 +7296,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 260.35 128.27 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "cfc86c2d-db24-4611-837c-c607e60b4cb0")
-		(property "Reference" "#PWR0131"
-			(at 260.35 134.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 260.096 134.112 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 260.35 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 260.35 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 260.35 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "685e1096-ff9c-43cd-9609-89e1d3042c3c")
-		)
-		(instances
-			(project "TrafficMap"
-				(path "/01e8b9bd-2382-49ee-977c-80712c9b54b2"
-					(reference "#PWR0131")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_Small_US")
 		(at 172.72 148.59 270)
 		(unit 1)
@@ -7727,201 +7528,6 @@
 			(project "TrafficMap"
 				(path "/01e8b9bd-2382-49ee-977c-80712c9b54b2"
 					(reference "#PWR04")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "1825232-1:1825232-1")
-		(at 248.92 115.57 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e756ebdb-f037-4a04-bda5-ba56907ea481")
-		(property "Reference" "U14"
-			(at 248.92 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1825232-1"
-			(at 248.92 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "1825232-1:1825232-1"
-			(at 248.92 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 248.92 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 248.92 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Comment" "1825232-1"
-			(at 248.92 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "MF" "TE Connectivity"
-			(at 248.92 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "Description_1" "Switch Slide ON None ON SPDT Side Slide 0.2A 30VDC 10000Cycles PC Pins Bracket Mount/Through Hole Carton"
-			(at 248.92 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "Package" "None"
-			(at 248.92 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "Price" "None"
-			(at 248.92 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "SnapEDA_Link" "https://www.snapeda.com/parts/1825232-1/TE+Connectivity+Alcoswitch+Switches/view-part/?ref=snap"
-			(at 248.92 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "MP" "1825232-1"
-			(at 248.92 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "Availability" "In Stock"
-			(at 248.92 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "Check_prices" "https://www.snapeda.com/parts/1825232-1/TE+Connectivity+Alcoswitch+Switches/view-part/?ref=eda"
-			(at 248.92 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/TEConnectivity-18252321/C5167252"
-			(at 248.92 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "JLCPCB PN" "C5167252"
-			(at 248.92 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "JLCPCB Part #" ""
-			(at 248.92 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "GND1"
-			(uuid "8c2f5f93-5b4e-4008-ac83-1aa90a0cc152")
-		)
-		(pin "3"
-			(uuid "d6d2aee6-2e2a-4ba2-9d7a-2e726c646fd1")
-		)
-		(pin "1"
-			(uuid "5d2b5e3f-d0e8-4098-96d7-9c5f3e1cc994")
-		)
-		(pin "2"
-			(uuid "90643a5c-bac8-4776-b5f7-3b2cf91c4bf1")
-		)
-		(pin "GND"
-			(uuid "e1652eb1-b9bd-481e-bd40-6d2a3655f8fa")
-		)
-		(instances
-			(project "TrafficMap"
-				(path "/01e8b9bd-2382-49ee-977c-80712c9b54b2"
-					(reference "U14")
 					(unit 1)
 				)
 			)
