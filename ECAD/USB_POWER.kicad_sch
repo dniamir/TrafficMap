@@ -2198,6 +2198,18 @@
 		(uuid 63ffda83-7eef-46ad-b312-d4212bc54ac0)
 	)
 	(rectangle
+		(start 223.52 82.55)
+		(end 279.4 146.05)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 750af1b9-0541-4ea2-ba12-b5c6283fc1fd)
+	)
+	(rectangle
 		(start 127 16.51)
 		(end 276.86 78.74)
 		(stroke
@@ -2220,6 +2232,16 @@
 			(type none)
 		)
 		(uuid f74948d6-9507-4b5c-aaae-7603aa181df6)
+	)
+	(text "ESD"
+		(exclude_from_sim no)
+		(at 252.73 95.25 0)
+		(effects
+			(font
+				(size 4 4)
+			)
+		)
+		(uuid "2a24da88-d249-43ea-aa7a-48b5bad88f32")
 	)
 	(text "3.3V Buck-Boost PMIC"
 		(exclude_from_sim no)
@@ -2591,7 +2613,7 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 119.38) (xy 246.38 119.38)
+			(xy 245.11 115.57) (xy 242.57 115.57)
 		)
 		(stroke
 			(width 0)
@@ -2601,7 +2623,7 @@
 	)
 	(wire
 		(pts
-			(xy 254 127) (xy 254 129.54)
+			(xy 250.19 123.19) (xy 250.19 125.73)
 		)
 		(stroke
 			(width 0)
@@ -2701,7 +2723,7 @@
 	)
 	(wire
 		(pts
-			(xy 254 114.3) (xy 254 111.76)
+			(xy 250.19 110.49) (xy 250.19 107.95)
 		)
 		(stroke
 			(width 0)
@@ -2881,7 +2903,7 @@
 	)
 	(wire
 		(pts
-			(xy 259.08 119.38) (xy 261.62 119.38)
+			(xy 255.27 115.57) (xy 257.81 115.57)
 		)
 		(stroke
 			(width 0)
@@ -2991,7 +3013,7 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 121.92) (xy 246.38 121.92)
+			(xy 245.11 118.11) (xy 242.57 118.11)
 		)
 		(stroke
 			(width 0)
@@ -3121,7 +3143,7 @@
 	)
 	(wire
 		(pts
-			(xy 259.08 121.92) (xy 261.62 121.92)
+			(xy 255.27 118.11) (xy 257.81 118.11)
 		)
 		(stroke
 			(width 0)
@@ -3997,7 +4019,7 @@
 		)
 	)
 	(label "USB_D+"
-		(at 261.62 119.38 0)
+		(at 257.81 115.57 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4007,7 +4029,7 @@
 		(uuid "06e4848f-e720-4b89-a602-cc1ef84d9742")
 	)
 	(label "USB_D+"
-		(at 246.38 119.38 180)
+		(at 242.57 115.57 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4017,7 +4039,7 @@
 		(uuid "0fd6c1ee-8791-40f5-94dc-f07edc2403dc")
 	)
 	(label "USB_D-"
-		(at 246.38 121.92 180)
+		(at 242.57 118.11 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4027,7 +4049,7 @@
 		(uuid "1b34bde9-ca6d-4428-874f-2a02e508d994")
 	)
 	(label "USB_D-"
-		(at 261.62 121.92 0)
+		(at 257.81 118.11 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4082,7 +4104,7 @@
 	)
 	(global_label "VDD_USB_RAW"
 		(shape input)
-		(at 254 111.76 0)
+		(at 250.19 107.95 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4092,7 +4114,7 @@
 		)
 		(uuid "370845f2-f1c6-476c-b0c1-b417974a4cca")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 254 111.76 0)
+			(at 250.19 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5090,7 +5112,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 254 129.54 0)
+		(at 250.19 125.73 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -5098,7 +5120,7 @@
 		(dnp no)
 		(uuid "50fd4f85-f4f1-4fd7-ae6b-37642ed57444")
 		(property "Reference" "#PWR0210"
-			(at 256.54 127 0)
+			(at 252.73 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5108,7 +5130,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 256.54 133.35 0)
+			(at 252.73 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5117,7 +5139,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 254 129.54 0)
+			(at 250.19 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5126,7 +5148,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 254 129.54 0)
+			(at 250.19 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5135,7 +5157,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 254 129.54 0)
+			(at 250.19 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6621,7 +6643,7 @@
 				(hide yes)
 			)
 		)
-		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/26851-0805W8F1005T5E/C26108"
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/YAGEO-RC0805FR0710ML/C114525"
 			(at 92.71 71.12 90)
 			(effects
 				(font
@@ -6630,7 +6652,7 @@
 				(hide yes)
 			)
 		)
-		(property "JLCPCB PN" "C26108"
+		(property "JLCPCB PN" "C114525"
 			(at 92.71 71.12 90)
 			(effects
 				(font
@@ -6884,7 +6906,7 @@
 	)
 	(symbol
 		(lib_id "Diode:SMAJ5.0A")
-		(at 187.96 105.41 180)
+		(at 187.96 105.41 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6979,7 +7001,7 @@
 	)
 	(symbol
 		(lib_id "Power_Protection:USBLC6-2SC6")
-		(at 254 119.38 0)
+		(at 250.19 115.57 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6987,7 +7009,7 @@
 		(dnp no)
 		(uuid "da4db0d3-3232-4e37-9071-7c886a678d5d")
 		(property "Reference" "U6"
-			(at 256.54 116.84 0)
+			(at 252.73 113.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6996,7 +7018,7 @@
 			)
 		)
 		(property "Value" "USBLC6-2SC6"
-			(at 256.54 120.65 0)
+			(at 255.27 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7005,7 +7027,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
-			(at 254 119.38 0)
+			(at 250.19 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7014,7 +7036,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 254 119.38 0)
+			(at 250.19 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7023,7 +7045,25 @@
 			)
 		)
 		(property "Description" ""
-			(at 254 119.38 0)
+			(at 250.19 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/STMicroelectronics-USBLC62SC6/C7519"
+			(at 250.19 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C7519"
+			(at 250.19 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)

@@ -3219,222 +3219,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Switch:SW_MEC_5E"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "SW"
-				(at 0.635 5.715 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "SW_MEC_5E"
-				(at 0 -3.175 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 7.62 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "http://www.apem.com/int/index.php?controller=attachment&id_attachment=1371"
-				(at 0 7.62 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "MEC 5E single pole normally-open tactile switch"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "switch normally-open pushbutton push-button"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "SW*MEC*5G*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "SW_MEC_5E_0_1"
-				(polyline
-					(pts
-						(xy -2.54 0) (xy -2.54 2.54) (xy -2.286 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.286 3.81) (xy 2.286 3.81)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -1.778 2.54)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 3.81) (xy 0 5.588)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 1.778 2.54)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 0) (xy 2.54 2.54) (xy 2.286 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 2.54 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 2.54 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "easyeda2kicad:SN74AHCT125DR"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -4050,6 +3834,12 @@
 		(uuid "53539128-0942-4a02-a98d-d3aa79d46d7f")
 	)
 	(junction
+		(at 186.69 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "53544c6b-0f9e-4e8d-9bf5-dc5f2eaea1dc")
+	)
+	(junction
 		(at 76.2 95.25)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4104,16 +3894,10 @@
 		(uuid "a499b420-78d0-4e8a-bfa3-b646fe63f1b6")
 	)
 	(junction
-		(at 186.69 91.44)
+		(at 205.74 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "b2be853c-a4d9-4962-845b-45e62142fa9e")
-	)
-	(junction
-		(at 201.93 92.71)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d44cfcd6-f2ab-4815-ba21-d2556b3dce53")
+		(uuid "a9ae98bb-bd46-4633-bfba-1cd993fb8f1e")
 	)
 	(junction
 		(at 256.54 140.97)
@@ -4122,10 +3906,10 @@
 		(uuid "d67a777b-27e7-4854-abf3-40a794533fbd")
 	)
 	(junction
-		(at 186.69 93.98)
+		(at 186.69 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "f727e885-c6d5-4648-a647-e2a15cca7979")
+		(uuid "f1b90561-c64d-4b69-b1cc-5cbb76a78e8e")
 	)
 	(no_connect
 		(at 135.89 57.15)
@@ -4329,6 +4113,16 @@
 	)
 	(wire
 		(pts
+			(xy 186.69 91.44) (xy 186.69 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01e75d75-a391-456c-a254-116bcd5b44b3")
+	)
+	(wire
+		(pts
 			(xy 247.65 77.47) (xy 255.27 77.47)
 		)
 		(stroke
@@ -4336,6 +4130,16 @@
 			(type default)
 		)
 		(uuid "022e4bc1-b48a-4cc8-af4e-39d1ae97c5b9")
+	)
+	(wire
+		(pts
+			(xy 186.69 104.14) (xy 186.69 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02bc0de5-fdf8-4832-88cc-ec4cde2a9dee")
 	)
 	(wire
 		(pts
@@ -4389,6 +4193,16 @@
 	)
 	(wire
 		(pts
+			(xy 199.39 92.71) (xy 205.74 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ed91201-119e-4a09-ab97-92d47e38ba43")
+	)
+	(wire
+		(pts
 			(xy 119.38 114.3) (xy 119.38 116.84)
 		)
 		(stroke
@@ -4396,26 +4210,6 @@
 			(type default)
 		)
 		(uuid "0f73b6c4-058e-4776-8041-d5a681bbb7bf")
-	)
-	(wire
-		(pts
-			(xy 201.93 91.44) (xy 201.93 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "117e384f-2902-47e4-906b-abfadf926808")
-	)
-	(wire
-		(pts
-			(xy 199.39 93.98) (xy 201.93 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "13c3334b-f510-4e61-89c0-f08c95572c2d")
 	)
 	(wire
 		(pts
@@ -4526,16 +4320,6 @@
 			(type default)
 		)
 		(uuid "215dce36-938a-4203-b84d-359266948ecc")
-	)
-	(wire
-		(pts
-			(xy 186.69 90.17) (xy 186.69 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "229c3eee-7b2e-4fe3-bfb6-ade6b1aa26ee")
 	)
 	(wire
 		(pts
@@ -4749,7 +4533,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 92.71) (xy 205.74 96.52)
+			(xy 205.74 92.71) (xy 205.74 104.14)
 		)
 		(stroke
 			(width 0)
@@ -4979,13 +4763,13 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 92.71) (xy 201.93 93.98)
+			(xy 186.69 104.14) (xy 191.77 104.14)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7c5000ca-a8cb-47a8-b630-2235ba261650")
+		(uuid "807222f4-3920-43d3-a42b-0bd59d679cd0")
 	)
 	(wire
 		(pts
@@ -5159,17 +4943,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 93.98) (xy 186.69 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9c2426d9-ba0d-4129-bf7f-605892f38500")
-	)
-	(wire
-		(pts
-			(xy 186.69 91.44) (xy 186.69 93.98)
+			(xy 186.69 90.17) (xy 186.69 91.44)
 		)
 		(stroke
 			(width 0)
@@ -5186,6 +4960,16 @@
 			(type default)
 		)
 		(uuid "9f9736a2-ac82-4cfc-847b-0d5858ea2910")
+	)
+	(wire
+		(pts
+			(xy 191.77 92.71) (xy 191.77 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0363524-c67d-4447-bcfc-d9b36b4b0055")
 	)
 	(wire
 		(pts
@@ -5269,6 +5053,16 @@
 	)
 	(wire
 		(pts
+			(xy 199.39 104.14) (xy 205.74 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa3ffbc7-c77c-47ab-9f31-a057293625cd")
+	)
+	(wire
+		(pts
 			(xy 102.87 90.17) (xy 102.87 85.09)
 		)
 		(stroke
@@ -5299,13 +5093,13 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 110.49) (xy 186.69 93.98)
+			(xy 199.39 102.87) (xy 199.39 104.14)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "bb348f18-78d4-40c7-b005-73c9ac4fc7ff")
+		(uuid "bb5e3819-4f37-4974-aabe-198b39de9aa4")
 	)
 	(wire
 		(pts
@@ -5329,6 +5123,16 @@
 	)
 	(wire
 		(pts
+			(xy 186.69 91.44) (xy 191.77 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c6ea2da7-97cc-49eb-ae7c-6d4e7bff20ef")
+	)
+	(wire
+		(pts
 			(xy 102.87 82.55) (xy 100.33 82.55)
 		)
 		(stroke
@@ -5349,13 +5153,13 @@
 	)
 	(wire
 		(pts
-			(xy 199.39 91.44) (xy 201.93 91.44)
+			(xy 191.77 102.87) (xy 191.77 104.14)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "cd85130d-c561-4366-b84f-c55ff464a915")
+		(uuid "cbacdbc1-a02c-409f-a6bb-0e66b816eeb8")
 	)
 	(wire
 		(pts
@@ -5406,16 +5210,6 @@
 			(type default)
 		)
 		(uuid "d7a49c19-69be-46b3-990d-2592efd07500")
-	)
-	(wire
-		(pts
-			(xy 205.74 92.71) (xy 201.93 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d85d40ad-97c4-4351-9971-e49ff509e580")
 	)
 	(wire
 		(pts
@@ -5476,16 +5270,6 @@
 			(type default)
 		)
 		(uuid "e1ced307-0f40-4692-b145-fa398b972be4")
-	)
-	(wire
-		(pts
-			(xy 189.23 91.44) (xy 186.69 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e36a86ef-fd92-43b3-8e41-367029f07862")
 	)
 	(wire
 		(pts
@@ -6355,6 +6139,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/TexasInstruments-SN74AHCT125DR/C155176"
+			(at 90.17 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C155176"
+			(at 90.17 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "4"
 			(uuid "1cd72bae-6590-4f86-89fc-14bec62eb069")
 		)
@@ -6653,7 +6455,7 @@
 				(hide yes)
 			)
 		)
-		(property "JLCPCB Link" ""
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2064-CL21B105KAFNFNE/C1712"
 			(at 116.84 33.02 0)
 			(effects
 				(font
@@ -6662,7 +6464,7 @@
 				(hide yes)
 			)
 		)
-		(property "JLCPCB PN" ""
+		(property "JLCPCB PN" "C1712"
 			(at 116.84 33.02 0)
 			(effects
 				(font
@@ -6957,6 +6759,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/160838-0805W8F1003T5E/C149504"
+			(at 119.38 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C149504"
+			(at 119.38 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "1f6b77ff-4d71-48fa-a4a6-7449ebd4264c")
 		)
@@ -7159,7 +6979,7 @@
 				(hide yes)
 			)
 		)
-		(property "JLCPCB Link" ""
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2131-CL21A475KAQNNNE/C1779"
 			(at 107.95 33.02 0)
 			(effects
 				(font
@@ -7168,7 +6988,7 @@
 				(hide yes)
 			)
 		)
-		(property "JLCPCB PN" ""
+		(property "JLCPCB PN" "C1779"
 			(at 107.95 33.02 0)
 			(effects
 				(font
@@ -7464,6 +7284,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/85425-NCD0805R1/C84256"
+			(at 203.2 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C84256"
+			(at 203.2 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "a7362059-e9b1-4bfd-af2e-5941ac34e090")
 		)
@@ -7474,6 +7312,198 @@
 			(project "TrafficMap"
 				(path "/01e8b9bd-2382-49ee-977c-80712c9b54b2"
 					(reference "D54")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "436331045822:436331045822")
+		(at 196.85 97.79 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4b8bdf07-652d-43b0-9781-9510d5e47a4b")
+		(property "Reference" "S2"
+			(at 194.056 90.932 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "436331045822"
+			(at 188.214 104.648 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "436331045822:436331045822"
+			(at 196.85 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 196.85 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 196.85 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MF" "Wurth Electronics"
+			(at 196.85 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Description_1" "4.7*3.5mm, side push type, SMT, with boss design, height 1.65mm, black actuator , 220gf, T&R"
+			(at 196.85 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Package" "None"
+			(at 196.85 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Price" "None"
+			(at 196.85 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "SnapEDA_Link" "https://www.snapeda.com/parts/436331045822/Wurth+Electronics/view-part/?ref=snap"
+			(at 196.85 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "MP" "436331045822"
+			(at 196.85 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Availability" "In Stock"
+			(at 196.85 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Check_prices" "https://www.snapeda.com/parts/436331045822/Wurth+Electronics/view-part/?ref=eda"
+			(at 196.85 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/WurthElektronik-436331045822/C6089591"
+			(at 196.85 97.79 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C6089591"
+			(at 196.85 97.79 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Link" ""
+			(at 196.85 97.79 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part #" ""
+			(at 196.85 97.79 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "68d1d4a5-b31e-478f-95cc-4501aeeea88d")
+		)
+		(pin "2"
+			(uuid "d7061c7b-8949-475c-a169-511ff2311bbe")
+		)
+		(pin "3"
+			(uuid "ff50239e-0695-4fa6-abb5-41583a289d3f")
+		)
+		(pin "4"
+			(uuid "18950f72-4f98-43d7-b0e3-0710500af985")
+		)
+		(instances
+			(project "TrafficMap"
+				(path "/01e8b9bd-2382-49ee-977c-80712c9b54b2"
+					(reference "S2")
 					(unit 1)
 				)
 			)
@@ -8431,7 +8461,7 @@
 				(hide yes)
 			)
 		)
-		(property "JLCPCB Link" ""
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2131-CL21A475KAQNNNE/C1779"
 			(at 166.37 25.4 0)
 			(effects
 				(font
@@ -8440,7 +8470,7 @@
 				(hide yes)
 			)
 		)
-		(property "JLCPCB PN" ""
+		(property "JLCPCB PN" "C1779"
 			(at 166.37 25.4 0)
 			(effects
 				(font
@@ -9191,6 +9221,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/18208-0805W8F2201T5E/C17520"
+			(at 203.2 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C17520"
+			(at 203.2 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "3689d273-a404-4cf0-ab5f-d3eb8b186997")
 		)
@@ -9506,7 +9554,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "A2541WV-2x5P"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2408301019_hanxia-HX-PZ1-27-2x5P-TP_C41376037.pdf"
 			(at 250.19 44.45 0)
 			(effects
 				(font
@@ -9524,7 +9572,7 @@
 				(hide yes)
 			)
 		)
-		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/HanElectricity-1271WV2x5P/C7470090"
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/hanxia-HX_PZ1_27_2x5PTP/C41376037"
 			(at 250.19 44.45 0)
 			(effects
 				(font
@@ -9533,7 +9581,7 @@
 				(hide yes)
 			)
 		)
-		(property "JLCPCB PN" "C7470090"
+		(property "JLCPCB PN" "C41376037"
 			(at 250.19 44.45 0)
 			(effects
 				(font
@@ -9963,7 +10011,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 205.74 96.52 0)
+		(at 205.74 104.14 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -9971,7 +10019,7 @@
 		(dnp no)
 		(uuid "e4ab98c8-bcaf-4ca6-9c5c-7787d5b779d9")
 		(property "Reference" "#PWR0232"
-			(at 208.28 93.98 0)
+			(at 208.28 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9981,7 +10029,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 208.28 100.33 0)
+			(at 208.28 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9990,7 +10038,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 205.74 96.52 0)
+			(at 205.74 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9999,7 +10047,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 205.74 96.52 0)
+			(at 205.74 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10008,7 +10056,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 205.74 96.52 0)
+			(at 205.74 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10023,81 +10071,6 @@
 			(project "TrafficMap"
 				(path "/01e8b9bd-2382-49ee-977c-80712c9b54b2"
 					(reference "#PWR0232")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_MEC_5E")
-		(at 194.31 93.98 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "e4b8b7fb-1168-4d2e-a1ac-98c78a50c6d5")
-		(property "Reference" "S2"
-			(at 196.85 91.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "USER"
-			(at 191.77 95.25 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Homemade_Library:tact_button_upright_v1"
-			(at 194.31 93.98 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 194.31 93.98 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 194.31 93.98 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "39e8ca3d-29f9-4074-a3c0-af795afed811")
-		)
-		(pin "2"
-			(uuid "9b3aea53-93b6-42a3-8e24-14d4f776829a")
-		)
-		(pin "4"
-			(uuid "6f95618b-ce05-495d-9983-37ad1dec8e20")
-		)
-		(pin "3"
-			(uuid "10b6f891-f82d-41bf-b311-62b264283f9b")
-		)
-		(instances
-			(project "TrafficMap"
-				(path "/01e8b9bd-2382-49ee-977c-80712c9b54b2"
-					(reference "S2")
 					(unit 1)
 				)
 			)
@@ -10284,6 +10257,24 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 113.03 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 113.03 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
 			(at 113.03 85.09 0)
 			(effects
 				(font

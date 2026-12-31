@@ -6829,7 +6829,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E"
+		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
 			(at 57.15 175.26 0)
 			(effects
 				(font
@@ -6977,6 +6977,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 57.15 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 57.15 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "ded5acd6-afde-49b7-a912-d4fafd068620")
 		)
@@ -7045,6 +7063,24 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 298.45 201.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 298.45 201.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
 			(at 298.45 201.93 0)
 			(effects
 				(font
@@ -7159,7 +7195,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
+		(property "Footprint" "SK6812-E:LED_SK6812-E"
 			(at 152.4 320.04 0)
 			(effects
 				(font
@@ -7304,6 +7340,24 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 152.4 320.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 152.4 320.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -7383,6 +7437,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 298.45 250.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
+			(at 298.45 250.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "1576eac3-81b1-4789-893d-ff3ceea8824f")
 		)
@@ -7453,6 +7525,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 398.78 274.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
+			(at 398.78 274.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "9add700b-967b-48f1-8c6b-9b8b1f06cdac")
 		)
@@ -7494,7 +7584,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
+		(property "Footprint" "SK6812-E:LED_SK6812-E"
 			(at 353.06 248.92 0)
 			(effects
 				(font
@@ -7639,6 +7729,24 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 353.06 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 353.06 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -7689,7 +7797,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E"
+		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
 			(at 152.4 175.26 0)
 			(effects
 				(font
@@ -7834,6 +7942,24 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 152.4 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 152.4 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -8079,7 +8205,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E"
+		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
 			(at 252.73 104.14 0)
 			(effects
 				(font
@@ -8224,6 +8350,24 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 252.73 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 252.73 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -8404,7 +8548,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
+		(property "Footprint" "SK6812-E:LED_SK6812-E"
 			(at 152.4 271.78 0)
 			(effects
 				(font
@@ -8552,6 +8696,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 152.4 271.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 152.4 271.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "babc68ab-d772-4769-a401-26ee1505bdae")
 		)
@@ -8620,6 +8782,24 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 398.78 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 398.78 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
 			(at 398.78 57.15 0)
 			(effects
 				(font
@@ -8994,7 +9174,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E"
+		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
 			(at 353.06 224.79 0)
 			(effects
 				(font
@@ -9139,6 +9319,24 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 353.06 224.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 353.06 224.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -9189,7 +9387,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E"
+		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
 			(at 353.06 200.66 0)
 			(effects
 				(font
@@ -9334,6 +9532,24 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 353.06 200.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 353.06 200.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -9449,7 +9665,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
+		(property "Footprint" "SK6812-E:LED_SK6812-E"
 			(at 57.15 271.78 0)
 			(effects
 				(font
@@ -9594,6 +9810,24 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 57.15 271.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 57.15 271.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -9644,7 +9878,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
+		(property "Footprint" "SK6812-E:LED_SK6812-E"
 			(at 57.15 78.74 0)
 			(effects
 				(font
@@ -9789,6 +10023,24 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 57.15 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 57.15 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -9904,7 +10156,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E"
+		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
 			(at 252.73 128.27 0)
 			(effects
 				(font
@@ -10049,6 +10301,24 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 252.73 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 252.73 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -10258,6 +10528,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 298.45 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
+			(at 298.45 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "e2d66b1d-3a21-4b04-aba8-c9943075a7ec")
 		)
@@ -10299,7 +10587,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
+		(property "Footprint" "SK6812-E:LED_SK6812-E"
 			(at 353.06 152.4 0)
 			(effects
 				(font
@@ -10444,6 +10732,24 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 353.06 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 353.06 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -10494,7 +10800,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E"
+		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
 			(at 252.73 248.92 0)
 			(effects
 				(font
@@ -10639,6 +10945,24 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 252.73 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 252.73 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -10783,6 +11107,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 398.78 226.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
+			(at 398.78 226.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "d6c5bf6a-1701-439f-8814-aa39c5ae773d")
 		)
@@ -10889,7 +11231,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E"
+		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
 			(at 152.4 199.39 0)
 			(effects
 				(font
@@ -11037,6 +11379,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 152.4 199.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 152.4 199.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "ff3899e4-19a7-4769-9e10-5c0ba440353f")
 		)
@@ -11170,6 +11530,24 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 198.12 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 198.12 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
 			(at 198.12 152.4 0)
 			(effects
 				(font
@@ -11349,7 +11727,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
+		(property "Footprint" "SK6812-E:LED_SK6812-E"
 			(at 57.15 54.61 0)
 			(effects
 				(font
@@ -11497,6 +11875,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 57.15 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 57.15 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "97794d26-773b-4074-9dfb-989f75813e36")
 		)
@@ -11573,6 +11969,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 198.12 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
+			(at 198.12 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "10d61c50-f5f6-4e5c-a8f1-a8eadf21ebb5")
 		)
@@ -11635,6 +12049,24 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 198.12 176.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 198.12 176.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
 			(at 198.12 176.53 0)
 			(effects
 				(font
@@ -11770,6 +12202,24 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 298.45 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 298.45 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
 			(at 298.45 105.41 0)
 			(effects
 				(font
@@ -11978,6 +12428,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 102.87 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
+			(at 102.87 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "dc72ac65-48d0-427c-948e-3e364dba891c")
 		)
@@ -12040,6 +12508,24 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 102.87 273.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 102.87 273.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
 			(at 102.87 273.05 0)
 			(effects
 				(font
@@ -12248,6 +12734,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 298.45 274.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
+			(at 298.45 274.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "4072458c-ca42-4568-8b7d-94567ed22de4")
 		)
@@ -12419,7 +12923,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E"
+		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
 			(at 152.4 247.65 0)
 			(effects
 				(font
@@ -12567,6 +13071,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 152.4 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 152.4 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "ed9aa8a3-47d7-4c99-8553-eb3829a7f90b")
 		)
@@ -12643,6 +13165,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 298.45 298.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
+			(at 298.45 298.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "29da1be1-e5bb-41f4-bcbc-628bea6eee83")
 		)
@@ -12705,6 +13245,24 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 298.45 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 298.45 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
 			(at 298.45 129.54 0)
 			(effects
 				(font
@@ -12913,6 +13471,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 198.12 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
+			(at 198.12 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "57c55277-b0f1-4baf-9219-c1e09b310d86")
 		)
@@ -12975,6 +13551,24 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 398.78 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 398.78 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
 			(at 398.78 33.02 0)
 			(effects
 				(font
@@ -13110,6 +13704,24 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 198.12 224.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 198.12 224.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
 			(at 198.12 224.79 0)
 			(effects
 				(font
@@ -13289,7 +13901,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
+		(property "Footprint" "SK6812-E:LED_SK6812-E"
 			(at 353.06 176.53 0)
 			(effects
 				(font
@@ -13434,6 +14046,24 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 353.06 176.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 353.06 176.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -13771,6 +14401,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/VikingTech-ARG05FTC5000/C2828857"
+			(at 34.29 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C2828857"
+			(at 34.29 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "86ee0f93-0f7b-4659-99e4-bb3bcbcb94a9")
 		)
@@ -13812,7 +14460,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E"
+		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
 			(at 57.15 30.48 0)
 			(effects
 				(font
@@ -13957,6 +14605,24 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 57.15 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 57.15 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -14101,6 +14767,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 198.12 297.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
+			(at 198.12 297.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "dd99a0b1-5673-4cfc-be9d-0e227f25add7")
 		)
@@ -14207,7 +14891,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E"
+		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
 			(at 252.73 152.4 0)
 			(effects
 				(font
@@ -14352,6 +15036,24 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 252.73 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 252.73 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -14402,7 +15104,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E"
+		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
 			(at 252.73 297.18 0)
 			(effects
 				(font
@@ -14547,6 +15249,24 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 252.73 297.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 252.73 297.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -14683,6 +15403,24 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 198.12 273.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 198.12 273.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
 			(at 198.12 273.05 0)
 			(effects
 				(font
@@ -14956,6 +15694,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 102.87 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
+			(at 102.87 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "00a6da24-36b7-4535-b287-dca1aa7201bb")
 		)
@@ -14997,7 +15753,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
+		(property "Footprint" "SK6812-E:LED_SK6812-E"
 			(at 252.73 200.66 0)
 			(effects
 				(font
@@ -15142,6 +15898,24 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 252.73 200.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 252.73 200.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -15221,6 +15995,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 298.45 226.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
+			(at 298.45 226.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "b9059965-1652-4fcd-a5a3-5b50fa132d17")
 		)
@@ -15262,7 +16054,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
+		(property "Footprint" "SK6812-E:LED_SK6812-E"
 			(at 152.4 127 0)
 			(effects
 				(font
@@ -15407,6 +16199,24 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 152.4 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 152.4 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -15457,7 +16267,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E"
+		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
 			(at 152.4 102.87 0)
 			(effects
 				(font
@@ -15602,6 +16412,24 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 152.4 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 152.4 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -15681,6 +16509,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 198.12 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
+			(at 198.12 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "0b28cbdf-60f7-4a6d-a193-33cf9858e250")
 		)
@@ -15722,7 +16568,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
+		(property "Footprint" "SK6812-E:LED_SK6812-E"
 			(at 152.4 78.74 0)
 			(effects
 				(font
@@ -15867,6 +16713,24 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 152.4 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 152.4 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -16003,6 +16867,24 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 198.12 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 198.12 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
 			(at 198.12 80.01 0)
 			(effects
 				(font
@@ -16211,6 +17093,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 398.78 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
+			(at 398.78 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "37cd2c72-456a-44ef-ac1f-b556fc87326e")
 		)
@@ -16252,7 +17152,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E"
+		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
 			(at 152.4 54.61 0)
 			(effects
 				(font
@@ -16397,6 +17297,24 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 152.4 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 152.4 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -16512,7 +17430,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E"
+		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
 			(at 353.06 128.27 0)
 			(effects
 				(font
@@ -16660,6 +17578,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 353.06 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 353.06 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "b29ff7e4-778d-4b9e-bb92-0534d0b6254a")
 		)
@@ -16728,6 +17664,24 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 102.87 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 102.87 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
 			(at 102.87 80.01 0)
 			(effects
 				(font
@@ -16936,6 +17890,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 398.78 201.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
+			(at 398.78 201.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "a9a6d4da-1fbb-4ef3-b202-7b125653b6ff")
 		)
@@ -17042,7 +18014,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E"
+		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
 			(at 57.15 247.65 0)
 			(effects
 				(font
@@ -17187,6 +18159,24 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 57.15 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 57.15 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -17526,6 +18516,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 102.87 200.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
+			(at 102.87 200.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "eefb9cf1-4e2d-489d-8d4d-c90c384e29af")
 		)
@@ -17567,7 +18575,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
+		(property "Footprint" "SK6812-E:LED_SK6812-E"
 			(at 152.4 30.48 0)
 			(effects
 				(font
@@ -17712,6 +18720,24 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 152.4 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 152.4 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -17827,7 +18853,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
+		(property "Footprint" "SK6812-E:LED_SK6812-E"
 			(at 57.15 127 0)
 			(effects
 				(font
@@ -17972,6 +18998,24 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 57.15 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 57.15 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -18022,7 +19066,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E"
+		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
 			(at 252.73 176.53 0)
 			(effects
 				(font
@@ -18167,6 +19211,24 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 252.73 176.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 252.73 176.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -18217,7 +19279,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
+		(property "Footprint" "SK6812-E:LED_SK6812-E"
 			(at 57.15 199.39 0)
 			(effects
 				(font
@@ -18362,6 +19424,24 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 57.15 199.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 57.15 199.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -18607,7 +19687,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E"
+		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
 			(at 152.4 295.91 0)
 			(effects
 				(font
@@ -18755,6 +19835,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 152.4 295.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 152.4 295.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "3d57709e-fed0-4f1b-b58e-e45e615863b5")
 		)
@@ -18888,6 +19986,24 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 102.87 321.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 102.87 321.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
 			(at 102.87 321.31 0)
 			(effects
 				(font
@@ -19067,7 +20183,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
+		(property "Footprint" "SK6812-E:LED_SK6812-E"
 			(at 57.15 223.52 0)
 			(effects
 				(font
@@ -19212,6 +20328,24 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 57.15 223.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 57.15 223.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -19421,6 +20555,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 198.12 200.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
+			(at 198.12 200.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "6661d573-6e81-4502-98a6-ec150e65c5a8")
 		)
@@ -19527,7 +20679,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
+		(property "Footprint" "SK6812-E:LED_SK6812-E"
 			(at 353.06 297.18 0)
 			(effects
 				(font
@@ -19672,6 +20824,24 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 353.06 297.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 353.06 297.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -19722,7 +20892,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E"
+		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
 			(at 57.15 295.91 0)
 			(effects
 				(font
@@ -19867,6 +21037,24 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 57.15 295.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 57.15 295.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -20011,6 +21199,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 102.87 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
+			(at 102.87 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "a1a59fc9-f901-442d-9464-73a498dd2ca0")
 		)
@@ -20081,6 +21287,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 398.78 250.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
+			(at 398.78 250.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "a0db931d-a661-4df2-a20a-8e121784950f")
 		)
@@ -20143,6 +21367,24 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 102.87 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 102.87 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
 			(at 102.87 104.14 0)
 			(effects
 				(font
@@ -20257,7 +21499,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E"
+		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
 			(at 152.4 151.13 0)
 			(effects
 				(font
@@ -20402,6 +21644,24 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 152.4 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 152.4 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -20611,6 +21871,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 398.78 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
+			(at 398.78 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "21f6ff18-310c-466b-8f19-60a1271c4dfc")
 		)
@@ -20717,7 +21995,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E"
+		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
 			(at 353.06 55.88 0)
 			(effects
 				(font
@@ -20862,6 +22140,24 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 353.06 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 353.06 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -20912,7 +22208,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
+		(property "Footprint" "SK6812-E:LED_SK6812-E"
 			(at 353.06 80.01 0)
 			(effects
 				(font
@@ -21057,6 +22353,24 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 353.06 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 353.06 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -21331,6 +22645,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 298.45 322.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
+			(at 298.45 322.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "27cf6b9a-ebb2-4088-92ae-183159f7a2a5")
 		)
@@ -21393,6 +22725,24 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 398.78 322.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 398.78 322.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
 			(at 398.78 322.58 0)
 			(effects
 				(font
@@ -21572,7 +22922,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E"
+		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
 			(at 353.06 321.31 0)
 			(effects
 				(font
@@ -21717,6 +23067,24 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 353.06 321.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 353.06 321.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -21861,6 +23229,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 102.87 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
+			(at 102.87 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "c9ca090b-f989-4464-8ef7-6dc70b4f76d0")
 		)
@@ -21988,6 +23374,24 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 398.78 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 398.78 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
 			(at 398.78 129.54 0)
 			(effects
 				(font
@@ -22131,6 +23535,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 398.78 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
+			(at 398.78 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "8072fd9d-4289-420c-9a57-f62dbdca030d")
 		)
@@ -22172,7 +23594,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
+		(property "Footprint" "SK6812-E:LED_SK6812-E"
 			(at 353.06 31.75 0)
 			(effects
 				(font
@@ -22320,6 +23742,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 353.06 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 353.06 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "b088b09e-f843-46f8-bdd9-30b694cefb9f")
 		)
@@ -22388,6 +23828,24 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 198.12 321.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 198.12 321.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
 			(at 198.12 321.31 0)
 			(effects
 				(font
@@ -22466,6 +23924,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 102.87 297.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
+			(at 102.87 297.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "d678ccea-2555-44ef-9bb8-f99364629d04")
 		)
@@ -22528,6 +24004,24 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 102.87 224.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 102.87 224.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
 			(at 102.87 224.79 0)
 			(effects
 				(font
@@ -22606,6 +24100,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 398.78 298.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
+			(at 398.78 298.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "8550c87b-dd43-46a5-b5f4-c090d7f28683")
 		)
@@ -22668,6 +24180,24 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 298.45 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 298.45 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
 			(at 298.45 81.28 0)
 			(effects
 				(font
@@ -22782,7 +24312,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
+		(property "Footprint" "SK6812-E:LED_SK6812-E"
 			(at 252.73 321.31 0)
 			(effects
 				(font
@@ -22927,6 +24457,24 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 252.73 321.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 252.73 321.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -23071,6 +24619,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 198.12 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
+			(at 198.12 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "fe2a9578-9ebd-4282-b85a-d440584c410a")
 		)
@@ -23112,7 +24678,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E"
+		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
 			(at 252.73 55.88 0)
 			(effects
 				(font
@@ -23257,6 +24823,24 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 252.73 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 252.73 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -23307,7 +24891,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
+		(property "Footprint" "SK6812-E:LED_SK6812-E"
 			(at 57.15 320.04 0)
 			(effects
 				(font
@@ -23452,6 +25036,24 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 57.15 320.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 57.15 320.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -23502,7 +25104,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
+		(property "Footprint" "SK6812-E:LED_SK6812-E"
 			(at 252.73 273.05 0)
 			(effects
 				(font
@@ -23647,6 +25249,24 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 252.73 273.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 252.73 273.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -23856,6 +25476,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 298.45 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
+			(at 298.45 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "da393b21-0a6f-42ad-8965-e509625846a0")
 		)
@@ -23991,6 +25629,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 298.45 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
+			(at 298.45 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "7585137e-0132-42a0-80ee-6c53319a50b4")
 		)
@@ -24097,7 +25753,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
+		(property "Footprint" "SK6812-E:LED_SK6812-E"
 			(at 57.15 151.13 0)
 			(effects
 				(font
@@ -24242,6 +25898,24 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 57.15 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 57.15 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -24581,6 +26255,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 102.87 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
+			(at 102.87 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "3f609af8-b5c4-4c51-8411-be1d8e632a19")
 		)
@@ -24622,7 +26314,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
+		(property "Footprint" "SK6812-E:LED_SK6812-E"
 			(at 353.06 104.14 0)
 			(effects
 				(font
@@ -24767,6 +26459,24 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 353.06 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 353.06 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -24882,7 +26592,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E"
+		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
 			(at 57.15 102.87 0)
 			(effects
 				(font
@@ -25030,6 +26740,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 57.15 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 57.15 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "8e99d1e9-3f5b-4217-b1f0-e7e778ca4814")
 		)
@@ -25098,6 +26826,24 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 102.87 176.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 102.87 176.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
 			(at 102.87 176.53 0)
 			(effects
 				(font
@@ -25631,6 +27377,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 198.12 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
+			(at 198.12 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "cc09bb10-1e6b-4fc5-99a8-b50607e2648e")
 		)
@@ -25693,6 +27457,24 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 398.78 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 398.78 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
 			(at 398.78 153.67 0)
 			(effects
 				(font
@@ -25807,7 +27589,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E"
+		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
 			(at 152.4 223.52 0)
 			(effects
 				(font
@@ -25952,6 +27734,24 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 152.4 223.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 152.4 223.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -26132,7 +27932,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
+		(property "Footprint" "SK6812-E:LED_SK6812-E"
 			(at 252.73 80.01 0)
 			(effects
 				(font
@@ -26277,6 +28077,24 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 252.73 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 252.73 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -26327,7 +28145,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
+		(property "Footprint" "SK6812-E:LED_SK6812-E"
 			(at 252.73 31.75 0)
 			(effects
 				(font
@@ -26472,6 +28290,24 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 252.73 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 252.73 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -26652,7 +28488,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
+		(property "Footprint" "SK6812-E:LED_SK6812-E"
 			(at 252.73 224.79 0)
 			(effects
 				(font
@@ -26797,6 +28633,24 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 252.73 224.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 252.73 224.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -27107,7 +28961,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SK6812-E:LED_SK6812-E"
+		(property "Footprint" "SK6812-E:LED_SK6812-E_CIRCLE"
 			(at 353.06 273.05 0)
 			(effects
 				(font
@@ -27255,6 +29109,24 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201"
+			(at 353.06 273.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C5149201"
+			(at 353.06 273.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "51a0a4ed-9abc-41b1-94d2-707ab9098c6e")
 		)
@@ -27388,6 +29260,24 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 298.45 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Link" "https://jlcpcb.com/partdetail/2063-CL21B104KBCNNNC/C1711"
+			(at 298.45 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PN" "C1711"
 			(at 298.45 33.02 0)
 			(effects
 				(font
